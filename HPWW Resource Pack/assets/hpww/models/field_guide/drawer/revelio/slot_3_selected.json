@@ -1,0 +1,7 @@
+{
+  "parent": "aj:blueprint/fg_spell_wheel/d_slot_3",
+  "textures": {
+    "0": "hpww:blueprint/field_guide/drawer/revelio/selected",
+    "particle": "hpww:blueprint/field_guide/drawer/revelio/selected"
+  }
+}

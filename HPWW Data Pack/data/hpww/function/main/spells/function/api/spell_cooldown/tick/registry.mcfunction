@@ -5,3 +5,4 @@ execute if data storage pdb:main in.cooldowns.protego run function hpww:main/spe
 execute if data storage pdb:main in.cooldowns.depulso run function hpww:main/spells/function/api/spell_cooldown/tick/spell {spell:"depulso"}
 execute if data storage pdb:main in.cooldowns.expelliarmus run function hpww:main/spells/function/api/spell_cooldown/tick/spell {spell:"expelliarmus"}
 execute if data storage pdb:main in.cooldowns.disillusionment run function hpww:main/spells/function/api/spell_cooldown/tick/spell {spell:"disillusionment"}
+execute if data storage pdb:main in.cooldowns.revelio run function hpww:main/spells/function/api/spell_cooldown/tick/spell {spell:"revelio"}

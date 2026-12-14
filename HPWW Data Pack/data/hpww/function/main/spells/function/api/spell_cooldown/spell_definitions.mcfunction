@@ -22,7 +22,10 @@ data modify storage hpww:gobal_spell_data protego set value {Spell:"protego",dis
 #Disillusionment
 data modify storage hpww:gobal_spell_data disillusionment set value {Spell:"disillusionment",display_name:"Disillusionment",icon_font:"disillusionment",Current_Key:"A100",Keys:{Active:"A100",Selected:"B100",Cooldown:{D_1:"C101",D_2:"C102",D_3:"C103",D_4:"C104",D_5:"C105",D_6:"C106",D_7:"C107",D_8:"C108",D_9:"C109",D_10:"C110",D_11:"C111",D_12:"C112",D_13:"C113",D_14:"C114",D_15:"C115",D_16:"C116",D_17:"C117",D_18:"C118",D_19:"C119",D_20:"C120",D_21:"C121",D_22:"C122",D_23:"C123",D_24:"C124",D_25:"C125",D_26:"C126"}}}
 
-data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego","depulso","expelliarmus","disillusionment"]
+#Revelio
+data modify storage hpww:gobal_spell_data revelio set value {Spell:"revelio",display_name:"Revelio",icon_font:"revelio",Current_Key:"A100",Keys:{Active:"A100",Selected:"B100",Cooldown:{D_1:"C101",D_2:"C102",D_3:"C103",D_4:"C104",D_5:"C105",D_6:"C106",D_7:"C107",D_8:"C108",D_9:"C109",D_10:"C110",D_11:"C111",D_12:"C112",D_13:"C113",D_14:"C114",D_15:"C115",D_16:"C116",D_17:"C117",D_18:"C118",D_19:"C119",D_20:"C120",D_21:"C121",D_22:"C122",D_23:"C123",D_24:"C124",D_25:"C125",D_26:"C126"}}}
+
+data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego","depulso","expelliarmus","disillusionment","revelio"]
 # Toggle callbacks run as and at the caster after a different spell's cast is accepted.
 data modify storage hpww:gobal_spell_data lumos.toggle set value {deactivate:"hpww:main/spells/function/lumos/lumos_cooldown"}
 data modify storage hpww:gobal_spell_data disillusionment.toggle set value {deactivate:"hpww:main/spells/function/disillusionment/function/deactivate"}
@@ -43,3 +46,4 @@ function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"levioso",p
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"depulso",page:3,slot:1}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"lumos",page:4,slot:1}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"disillusionment",page:4,slot:2}
+function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"revelio",page:4,slot:3}

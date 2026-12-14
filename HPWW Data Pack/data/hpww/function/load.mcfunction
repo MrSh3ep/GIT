@@ -24,6 +24,8 @@ execute if score #startup_message_player startup_message matches 1 run tellraw @
   advancement grant @a only hpww:spells/unlocked/expelliarmus_unlocked
   advancement grant @a only hpww:spells/unlocked/lumos_unlocked
 advancement grant @a only hpww:spells/unlocked/disillusionment_unlocked
+advancement grant @a only hpww:spells/unlocked/revelio_unlocked
+
 
   recipe give @a hpww:field_guide
 
