@@ -1,1 +1,1 @@
-dialog show @s hpww:settings_menu
+dialog show @s hpww:settings_menu/settings_menu

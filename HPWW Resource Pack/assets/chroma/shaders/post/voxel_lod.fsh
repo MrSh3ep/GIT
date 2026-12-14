@@ -2,6 +2,7 @@
 #extension GL_ARB_separate_shader_objects : require
 #include <minecraft:globals.glsl>
 #include <chroma:voxel_space.glsl>
+#include <chroma:voxel_occupancy.glsl>
 uniform sampler2D InSampler;
 layout(location = 0) flat in int cameraValid;
 layout(location = 12) flat in int historyValid;
@@ -47,10 +48,9 @@ void main() {
             for (int child = 0; child < 8; ++child) {
                 ivec3 v = first + ivec3(i * 2 + (child & 1), (child >> 1) & 1, child >> 2);
                 ivec2 record = chromaVoxSurfaceTexel(v, 0);
-                for (int slot = 0; slot < 4; ++slot) {
-                    uint word = readWord(record + ivec2(slot, 0));
-                    occupied = occupied || (word & 0x80000000u) != 0u
-                        || ((word & 0x40000000u) != 0u && ((word >> 14u) & 65535u) != 0u);
+                if (chromaSurfaceCellOccupied(InSampler, record)) {
+                    occupied = true;
+                    break;
                 }
             }
             if (occupied) result |= 3u << uint(i * 2);

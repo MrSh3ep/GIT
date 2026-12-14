@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:multi_action",
+    "title": "Settings / Visual",
+    "body": [],
+    "inputs": [
+        {
+            "type": "minecraft:boolean",
+            "key": "toggle_level_ui",
+            "label": "Toggle Player Level UI",
+            "initial": true
+        }
+    ],
+    "actions": [
+        {
+            "label": "Return",
+            "tooltip": {
+                "text": ""
+            },
+            "action": {
+                "type": "minecraft:show_dialog",
+                "dialog": "hpww:settings_menu/settings_menu"
+            }
+        }
+    ]
+}

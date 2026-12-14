@@ -391,7 +391,7 @@
       "output": "shadow_meta"
     },
     {
-      "vertex_shader": "chroma:post/shadow_pass",
+      "vertex_shader": "chroma:post/shadow_atlas",
       "fragment_shader": "chroma:post/shadow_map",
       "inputs": [
         {
@@ -400,6 +400,10 @@
         },
         {
           "sampler_name": "PreviousShadow",
+          "target": "shadow_map_history"
+        },
+        {
+          "sampler_name": "Atlas",
           "target": "shadow_map_history"
         },
         {
@@ -430,11 +434,15 @@
       "output": "shadow_map"
     },
     {
-      "vertex_shader": "chroma:post/shadow_pass",
+      "vertex_shader": "chroma:post/shadow_atlas",
       "fragment_shader": "chroma:post/shadow_surface",
       "inputs": [
         {
           "sampler_name": "Shadow",
+          "target": "shadow_map"
+        },
+        {
+          "sampler_name": "Atlas",
           "target": "shadow_map"
         },
         {
@@ -547,11 +555,19 @@
       "output": "voxel_meta_history"
     },
     {
-      "vertex_shader": "chroma:post/shadow_pass",
+      "vertex_shader": "chroma:post/shadow_atlas",
       "fragment_shader": "chroma:post/copy",
       "inputs": [
         {
           "sampler_name": "In",
+          "target": "shadow_map"
+        },
+        {
+          "sampler_name": "MatDec",
+          "target": "matdec"
+        },
+        {
+          "sampler_name": "Atlas",
           "target": "shadow_map"
         }
       ],

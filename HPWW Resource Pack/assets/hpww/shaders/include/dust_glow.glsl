@@ -4,7 +4,7 @@
 #define HPWW_DUST_FULLBRIGHT 1
 #define HPWW_DUST_EMISSION_GAIN 1.15
 #define HPWW_DUST_BLOOM_ENABLED 1
-#define HPWW_DUST_BLOOM_STRENGTH 0.15
+#define HPWW_DUST_BLOOM_STRENGTH 0.07
 #define HPWW_DUST_BLOOM_RADIUS 0.55
 
 // Only HPWW's dedicated dust sprites carry this RGB marker.

@@ -3,6 +3,7 @@
 #include <chroma:lighting.glsl>
 #include <chroma:light_bounds.glsl>
 uniform sampler2D LightBoundsSampler;
+uniform sampler2D MatDecSampler;
 layout(location = 1) flat in int cameraValid;
 layout(location = 0) out vec4 fragColor;
 void main() {
@@ -10,7 +11,8 @@ void main() {
     int bank = int(gl_FragCoord.x) & 3;
     ivec2 tile = ivec2(int(gl_FragCoord.x) / 4, int(gl_FragCoord.y));
     uint mask = 0u;
-    for (int k = bank * 32; k < min((bank + 1) * 32, CHROMA_LAMPS); ++k) {
+    int lamps = min(int(chromaMdBits(MatDecSampler, 42)), CHROMA_LAMPS);
+    for (int k = bank * 32; k < min((bank + 1) * 32, lamps); ++k) {
         uint packed = chromaBoundsRead(LightBoundsSampler, k);
         ivec4 r = chromaBoundsRect(packed);
         if ((packed & (1u << 28u)) != 0u &&

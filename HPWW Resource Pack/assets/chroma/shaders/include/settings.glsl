@@ -8,7 +8,7 @@
 // Shadows / Тени: 0 off / выкл., 1 on / вкл.
 #define CHROMA_SHADOWS_ENABLED 1
 // 1 faster / быстрее (64x64, 8 samples); 2 normal / обычное (128x128, 16).
-#define CHROMA_SHADOW_QUALITY 2
+#define CHROMA_SHADOW_QUALITY 1
 // Larger source = softer shadows / Больше источник = мягче тени.
 #define CHROMA_SOURCE_SIZE 0.35
 // Pixelated light and shadows / Пикселизация света и теней.
@@ -63,6 +63,6 @@
 // 1 immediate / каждый кадр; 8 staggered / по очереди за 8 кадров.
 #define CHROMA_SHADOW_REFRESH_FRAMES 1
 // Experimental adaptive filtering / Экспериментальная адаптивная фильтрация.
-#define CHROMA_ADAPTIVE_SHADOWS 1
+#define CHROMA_ADAPTIVE_SHADOWS 0
 
 #endif
