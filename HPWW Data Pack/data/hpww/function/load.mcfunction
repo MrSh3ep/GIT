@@ -178,6 +178,9 @@ scoreboard objectives add expelliarmus_wand_age dummy
 scoreboard objectives add expelliarmus_wand_spin dummy
 scoreboard objectives add expelliarmus_wand_spin_frame dummy
 
+#disenlugionent or wtv
+scoreboard objectives add disillusionment_activated dummy
+
 
     #Protego
         scoreboard objectives add protego_activated dummy
@@ -243,6 +246,7 @@ scoreboard objectives add target.glowing dummy
  
 # level
 function hpww:main/spells/function/api/level/internal/load
+scoreboard objectives add hpww.gray.fade dummy
 scoreboard objectives add hpww.gainingXP dummy
 scoreboard objectives add hpww.xp_nextlevel dummy
 scoreboard objectives add hpww.total_xp_nextlevel dummy

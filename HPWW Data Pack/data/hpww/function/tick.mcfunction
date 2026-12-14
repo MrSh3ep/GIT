@@ -87,6 +87,7 @@ function hpww:main/brewing/cauldron/tick
 
 #level and field_guide
 function hpww:main/spells/function/api/level/tick
+function hpww:main/shaders/grayscale/internal/tick
 
 execute as @a at @s run function hpww:main/field_guide/tick
 

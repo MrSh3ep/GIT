@@ -1,0 +1,3 @@
+
+const float HPWW_GRAYSCALE_STRENGTH = 0.7;
+const float HPWW_GRAYSCALE_FADE_SECONDS = 0.73;

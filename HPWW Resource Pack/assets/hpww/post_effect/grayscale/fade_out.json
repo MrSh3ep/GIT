@@ -1,0 +1,76 @@
+{
+  "targets": {
+    "fade_state": {
+      "width": 3,
+      "height": 1,
+      "persistent": true
+    },
+    "fade_prev": {
+      "width": 3,
+      "height": 1
+    },
+    "swap": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "minecraft:post/blit",
+      "inputs": [
+        { "sampler_name": "In", "target": "fade_state" }
+      ],
+      "output": "fade_prev",
+      "uniforms": {
+        "BlitConfig": [
+          {
+            "name": "ColorModulate",
+            "type": "vec4",
+            "value": [1.0, 1.0, 1.0, 1.0]
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "hpww:post/grayscale_advance",
+      "inputs": [
+        { "sampler_name": "History", "target": "fade_prev" }
+      ],
+      "output": "fade_state"
+    },
+    {
+      "vertex_shader": "hpww:post/grayscale_fade",
+      "fragment_shader": "hpww:post/grayscale",
+      "inputs": [
+        { "sampler_name": "In", "target": "minecraft:main" },
+        { "sampler_name": "Fade", "target": "fade_state" }
+      ],
+      "output": "swap",
+      "uniforms": {
+        "GrayscaleFade": [
+          {
+            "name": "Reverse",
+            "type": "int",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "minecraft:post/blit",
+      "inputs": [
+        { "sampler_name": "In", "target": "swap" }
+      ],
+      "output": "minecraft:main",
+      "uniforms": {
+        "BlitConfig": [
+          {
+            "name": "ColorModulate",
+            "type": "vec4",
+            "value": [1.0, 1.0, 1.0, 1.0]
+          }
+        ]
+      }
+    }
+  ]
+}
