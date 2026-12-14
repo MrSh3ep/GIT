@@ -1,4 +1,4 @@
-function hpww:main/spells/function/api/spell_cooldown/read_cooldown {spell:"protego"}
+function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"protego"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/protego/protego_sfx
 
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"protego",time:2}

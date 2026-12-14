@@ -1,4 +1,4 @@
-function hpww:main/spells/function/api/spell_cooldown/read_cooldown {spell:"depulso"}
+function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"depulso"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/depulso/depulso_cooldown_sfx
 
 function hpww:main/spells/function/depulso/start_vfx

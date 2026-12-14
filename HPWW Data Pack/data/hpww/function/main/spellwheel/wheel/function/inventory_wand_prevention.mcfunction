@@ -30,4 +30,3 @@ execute if items entity @s inventory.23 test_instance_block run item replace ent
 execute if items entity @s inventory.24 test_instance_block run item replace entity @s inventory.24 with air
 execute if items entity @s inventory.25 test_instance_block run item replace entity @s inventory.25 with air
 execute if items entity @s inventory.26 test_instance_block run item replace entity @s inventory.26 with air
-

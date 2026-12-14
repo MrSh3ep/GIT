@@ -1,6 +1,6 @@
 execute as @s at @s if score @s lumos_activated matches 1 run return run function hpww:main/spells/function/lumos/lumos_cooldown
 
-function hpww:main/spells/function/api/spell_cooldown/read_cooldown {spell:"lumos"}
+function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"lumos"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/lumos/lumos_cooldown_sfx
 
 

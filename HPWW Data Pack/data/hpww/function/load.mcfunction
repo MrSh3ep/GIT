@@ -170,6 +170,7 @@ scoreboard players set #-1 spacefont -1
 # Spells
 function hpww:main/field_guide/load
 function hpww:main/spells/function/api/spell_cooldown/spell_definitions
+data remove storage hpww:toggle_cast work
 function hpww:main/spells/function/api/spell_trails/api/trail_definition_examples
 scoreboard objectives add expelliarmus_wand_slot dummy
 scoreboard players set @a expelliarmus_wand_slot -1
