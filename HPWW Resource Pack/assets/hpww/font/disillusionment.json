@@ -1,0 +1,256 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_active.png",
+            "chars": [
+                "\ua100"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_selected.png",
+            "chars": [
+                "\ub100"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_1.png",
+            "chars": [
+                "\uc101"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_2.png",
+            "chars": [
+                "\uc102"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_3.png",
+            "chars": [
+                "\uc103"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_4.png",
+            "chars": [
+                "\uc104"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_5.png",
+            "chars": [
+                "\uc105"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_6.png",
+            "chars": [
+                "\uc106"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_7.png",
+            "chars": [
+                "\uc107"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_8.png",
+            "chars": [
+                "\uc108"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_9.png",
+            "chars": [
+                "\uc109"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_10.png",
+            "chars": [
+                "\uc110"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_11.png",
+            "chars": [
+                "\uc111"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_12.png",
+            "chars": [
+                "\uc112"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_13.png",
+            "chars": [
+                "\uc113"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_14.png",
+            "chars": [
+                "\uc114"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_15.png",
+            "chars": [
+                "\uc115"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_16.png",
+            "chars": [
+                "\uc116"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_17.png",
+            "chars": [
+                "\uc117"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_18.png",
+            "chars": [
+                "\uc118"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_19.png",
+            "chars": [
+                "\uc119"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_20.png",
+            "chars": [
+                "\uc120"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_21.png",
+            "chars": [
+                "\uc121"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_22.png",
+            "chars": [
+                "\uc122"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_23.png",
+            "chars": [
+                "\uc123"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_24.png",
+            "chars": [
+                "\uc124"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_25.png",
+            "chars": [
+                "\uc125"
+            ],
+            "ascent": 25,
+            "height": 46
+        },
+        {
+            "type": "bitmap",
+            "file": "hpww:spell_wheel/disillusionment/disillusionment_cooldown_26.png",
+            "chars": [
+                "\uc126"
+            ],
+            "ascent": 25,
+            "height": 46
+        }
+    ]
+}

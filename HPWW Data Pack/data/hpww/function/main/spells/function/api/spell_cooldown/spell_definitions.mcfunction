@@ -19,8 +19,10 @@ data modify storage hpww:gobal_spell_data expelliarmus set value {Spell:"expelli
 #Protego
 data modify storage hpww:gobal_spell_data protego set value {Spell:"protego",display_name:"Protego",icon_font:"custom_glyphs",Current_Key:"E014",Keys:{Active:"E014",Selected:"E014",Cooldown:{D_1:"E015",D_2:"E015",D_3:"E015",D_4:"E015",D_5:"E015",D_6:"E015",D_7:"E015",D_8:"E015",D_9:"E015",D_10:"E015",D_11:"E015",D_12:"E015",D_13:"E015",D_14:"E015",D_15:"E015",D_16:"E015",D_17:"E015",D_18:"E015",D_19:"E015",D_20:"E015",D_21:"E015",D_22:"E015",D_23:"E015",D_24:"E015",D_25:"E015",D_26:"E015"}}}
 
-data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego", "depulso", "expelliarmus"]
+#Disillusionment
+data modify storage hpww:gobal_spell_data disillusionment set value {Spell:"disillusionment",display_name:"Disillusionment",icon_font:"disillusionment",Current_Key:"A100",Keys:{Active:"A100",Selected:"B100",Cooldown:{D_1:"C101",D_2:"C102",D_3:"C103",D_4:"C104",D_5:"C105",D_6:"C106",D_7:"C107",D_8:"C108",D_9:"C109",D_10:"C110",D_11:"C111",D_12:"C112",D_13:"C113",D_14:"C114",D_15:"C115",D_16:"C116",D_17:"C117",D_18:"C118",D_19:"C119",D_20:"C120",D_21:"C121",D_22:"C122",D_23:"C123",D_24:"C124",D_25:"C125",D_26:"C126"}}}
 
+data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego","depulso","expelliarmus","disillusionment"]
 # Field Guide spell info. Use the text component you'd put after "tellraw @s".
 data modify storage hpww:gobal_spell_data lumos.drawer_message set value [{text:"Lumos",color:"#9fd6ff",bold:true},{text:" lights up your surroundings.",color:"white"}]
 data modify storage hpww:gobal_spell_data levioso.drawer_message set value [{text:"Levioso",color:"#ffed87",bold:true},{text:" lifts your target into the air.",color:"white"}]
@@ -36,3 +38,4 @@ function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"expelliarm
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"levioso",page:2,slot:1}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"depulso",page:3,slot:1}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"lumos",page:4,slot:1}
+function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"disillusionment",page:4,slot:2}

@@ -6,7 +6,7 @@
 // Измените значения здесь, сохраните файл и нажмите F3+T в Minecraft.
 
 // Shadows / Тени: 0 off / выкл., 1 on / вкл.
-#define CHROMA_SHADOWS_ENABLED 1
+#define CHROMA_SHADOWS_ENABLED 0
 // 1 faster / быстрее (64x64, 8 samples); 2 normal / обычное (128x128, 16).
 #define CHROMA_SHADOW_QUALITY 1
 // Larger source = softer shadows / Больше источник = мягче тени.
@@ -16,7 +16,7 @@
 #define CHROMA_SHADOW_PIXELS_PER_BLOCK 16
 
 // Normal maps / Карты нормалей. Strength / сила: 0.0 flat / плоско, 1.0 normal.
-#define CHROMA_NORMAL_MAPS 1
+#define CHROMA_NORMAL_MAPS 0
 #define CHROMA_NORMAL_STRENGTH 1.0
 
 // Local lamp halo / Ореол лампы. Radius in blocks / Радиус в блоках.

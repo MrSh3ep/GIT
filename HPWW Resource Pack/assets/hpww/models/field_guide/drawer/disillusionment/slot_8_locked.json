@@ -1,0 +1,7 @@
+{
+  "parent": "aj:blueprint/fg_spell_wheel/d_slot_8",
+  "textures": {
+    "0": "hpww:blueprint/field_guide/drawer/disillusionment/locked",
+    "particle": "hpww:blueprint/field_guide/drawer/disillusionment/locked"
+  }
+}
