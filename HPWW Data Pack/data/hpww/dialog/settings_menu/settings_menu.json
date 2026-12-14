@@ -19,6 +19,6 @@
   "button_width": 180,
   "dialogs": [
     "hpww:settings_menu/tutorials",
-    "hpww:settings_menu/visual"
+    "hpww:settings_menu/visuals"
   ]
 }

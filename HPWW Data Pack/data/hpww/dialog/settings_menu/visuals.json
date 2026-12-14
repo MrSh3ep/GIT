@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:multi_action",
+    "title": "Settings / Visuals",
+    "external_title": "Visuals",
+    "body": [],
+    "inputs": [
+        {
+            "type": "minecraft:boolean",
+            "key": "show_level_ui",
+            "label": "Show Player Level UI",
+            "initial": true
+        },
+        {
+            "type": "minecraft:boolean",
+            "key": "advanced_spell_trail_rendering",
+            "label": "Advanced Spell Trail Rendering",
+            "initial": true
+        }
+
+    ],
+    "actions": [
+        {
+            "label": ""
+        }
+    ],
+    "can_close_with_escape": false,
+    "after_action": "none",
+    "pause": false,
+    "columns": 1,
+    "exit_action": {
+        "label": "Exit",
+        "action": {
+            "type": "minecraft:show_dialog",
+            "dialog": "hpww:settings_menu/settings_menu"
+        }
+    }
+}

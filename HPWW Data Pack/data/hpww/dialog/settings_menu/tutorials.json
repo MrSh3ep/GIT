@@ -1,6 +1,7 @@
 {
   "type": "minecraft:dialog_list",
-  "title": "Settings",
+  "title": "Settings / Tutorials",
+  "external_title": "Tutorials",
   "body": [
     {
       "type": "minecraft:plain_message",
@@ -9,10 +10,14 @@
   ],
   "inputs": [],
   "can_close_with_escape": false,
-  "after_action": "close",
+  "after_action": "none",
   "pause": false,
   "exit_action": {
-    "label": "Exit",
+    "label": "Return",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "hpww:settings_menu/settings_menu"
+    },
     "width": 100
   },
   "columns": 1,
