@@ -1,6 +1,6 @@
 execute if entity @s[tag=expelliarmus_wand_landed] run return fail
 tag @s add expelliarmus_wand_landed
-tp @s ~ ~-0.05 ~
+tp @s ~ ~-0.03 ~
 
 scoreboard players reset @s expelliarmus_wand_age
 scoreboard players reset @s expelliarmus_wand_spin

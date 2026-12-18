@@ -41,6 +41,7 @@ execute as @a at @s run function hpww:main/spells/function/lumos/tick
     execute as @a[scores={protego_activated=1..}] at @s run function hpww:main/spells/function/protego/tick
     execute as @a[scores={protego_block_timer=1..}] at @s run function hpww:main/spells/function/protego/block_tick
     function hpww:main/spells/function/expelliarmus/function/disarmed_wand/tick
+    execute as @e[type=#hpww:excluded_revelio,scores={target.glowing=1..}] run function hpww:main/spells/function/revelio/function/tick_display
 
 
     function hpww:main/spellwheel/wheel/function/remove_extra_wands

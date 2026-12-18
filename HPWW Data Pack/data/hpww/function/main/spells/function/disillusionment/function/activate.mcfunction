@@ -1,6 +1,6 @@
 function hpww:main/spells/function/api/spell_cooldown/icons/set_selected {spell:"disillusionment",selected:true}
 
-playsound minecraft:block.amethyst_block.break master @s
+playsound minecraft:block.trial_spawner.ominous_activate master @s
 effect give @s invisibility infinite 1 true
 function hpww:main/shaders/grayscale/apply
 scoreboard players set @s disillusionment_activated 1
